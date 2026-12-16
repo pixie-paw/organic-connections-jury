@@ -1,0 +1,54 @@
+.plan-drawing {
+  position: absolute;
+  left: 60px;
+  top: 380px;
+  width: 1000px;
+  height: 540px;
+}
+
+.plan-legend {
+  position: absolute;
+  left: 1120px;
+  top: 430px;
+  width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.plan-legend-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.plan-legend-dot {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--blue);
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.plan-legend-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.plan-legend-title {
+  font-size: 26px;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.plan-legend-desc {
+  font-size: 20px;
+  line-height: 28px;
+}
