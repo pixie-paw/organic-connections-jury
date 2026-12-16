@@ -1,0 +1,17 @@
+.iterations-grid {
+  position: absolute;
+  left: 80px;
+  top: 346px;
+  width: 1760px;
+  display: grid;
+  grid-template-columns: repeat(12, 137.5px);
+  grid-auto-rows: 104px;
+  gap: 10px;
+}
+
+.iterations-grid img {
+  display: block;
+  width: 137.5px;
+  height: 104px;
+  object-fit: cover;
+}
