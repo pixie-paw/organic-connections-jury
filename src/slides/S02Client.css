@@ -1,0 +1,39 @@
+.client-name {
+  position: absolute;
+  left: 80px;
+  top: 260px;
+  width: 560px;
+  margin: 0;
+  font-size: 80px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.client-intro {
+  position: absolute;
+  left: 80px;
+  top: 464px;
+  width: 560px;
+  font-size: 30px;
+  line-height: 1.1;
+}
+
+.client-fact {
+  top: 650px;
+  width: 340px;
+  height: 260px;
+  padding: 28px;
+  gap: 16px;
+}
+
+.client-fact-big {
+  width: 100%;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.client-fact-text {
+  width: 100%;
+  font-size: 24px;
+  line-height: 1.2;
+}

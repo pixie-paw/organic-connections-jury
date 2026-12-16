@@ -100,3 +100,80 @@ body {
   font-size: 24px;
   z-index: 10;
 }
+
+/* ---------- Text styles used on many slides ---------- */
+
+/* Inter Light, the body text */
+.body {
+  font-family: var(--body-font);
+  font-weight: 300;
+}
+
+/* A white rule under a title */
+.rule {
+  position: absolute;
+  height: 4px;
+  background: var(--white);
+}
+
+/* A dark grey card, like the fact cards */
+.card {
+  position: absolute;
+  box-sizing: border-box;
+  background: #212324;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* A photo that fills its box and is cropped like in Figma */
+.photo {
+  position: absolute;
+  object-fit: cover;
+  display: block;
+}
+
+.caption {
+  position: absolute;
+  font-family: var(--body-font);
+  font-weight: 300;
+  font-size: 16px;
+  color: rgb(255 255 255 / 0.6);
+  white-space: nowrap;
+}
+
+/* ---------- Slide counter, bottom right ---------- */
+
+.counter {
+  position: absolute;
+  left: 1770px;
+  top: 995px;
+  width: 160px;
+  height: 60px;
+  font-size: 20px;
+  line-height: normal;
+}
+
+.counter-now {
+  position: absolute;
+  left: 0;
+  top: 5.82px;
+  font-weight: 700;
+}
+
+.counter-bar {
+  position: absolute;
+  left: 0;
+  top: 35px;
+  width: 24px;
+  height: 4px;
+  background: var(--white);
+}
+
+.counter-total {
+  position: absolute;
+  left: 40px;
+  top: 5.82px;
+  opacity: 0.5;
+}

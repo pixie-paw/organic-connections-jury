@@ -1,4 +1,5 @@
 // Slide 1: the cover (Figma frame "Jury 01 · Cover")
+import Footer from '../components/Footer';
 import Tag from '../components/Tag';
 import Wordmark from '../components/Wordmark';
 import './S01Cover.css';
@@ -36,12 +37,7 @@ export default function S01Cover() {
         UX · Visual Design
       </p>
 
-      <p class="footer-text" style={{ left: '80px' }}>
-        BACHELOR’S THESIS
-      </p>
-      <p class="footer-text" style={{ left: '377px' }}>
-        2026
-      </p>
+      <Footer counter={false} />
     </section>
   );
 }

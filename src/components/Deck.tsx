@@ -2,7 +2,9 @@
 import { createSignal, onCleanup, onMount, Show } from 'solid-js';
 import { Dynamic } from 'solid-js/web';
 import { slides } from '../slides';
-import { goToSlideNumber, next, prev, slideIndex } from '../state/deck';
+import { goToSlideNumber, next, prev, slideIndex, startDeck } from '../state/deck';
+
+startDeck(slides.length);
 
 export default function Deck() {
   // Digits typed in a row, for "type a number and press Enter"
