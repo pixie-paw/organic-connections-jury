@@ -1,0 +1,28 @@
+.patterns-row {
+  position: absolute;
+  left: 80px;
+  top: 440px;
+  display: flex;
+  gap: 40px;
+}
+
+.patterns-item {
+  width: 410px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.patterns-item img {
+  display: block;
+  width: 410px;
+  height: 410px;
+  object-fit: cover;
+}
+
+.patterns-name {
+  font-size: 26px;
+  font-weight: 500;
+  line-height: normal;
+}
+
