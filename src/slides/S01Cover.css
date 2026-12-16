@@ -1,0 +1,61 @@
+.cover-branches {
+  position: absolute;
+  left: 731px;
+  top: -30.46px;
+  width: 1902.134px;
+  height: 1623.979px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cover-branches-turn {
+  flex: none;
+  transform: rotate(-29.27deg);
+}
+
+.cover-branches-box {
+  position: relative;
+  width: 1657.856px;
+  height: 932.544px;
+  opacity: 0.2;
+  overflow: hidden;
+}
+
+.cover-branches-box img {
+  /* The drawing is bigger than its box; the box crops it, like in Figma */
+  position: absolute;
+  left: -738.25px;
+  top: -37.12px;
+  width: 2283.96px;
+  height: 981.33px;
+  max-width: none;
+}
+
+.cover-title {
+  position: absolute;
+  left: 80px;
+  top: 314px;
+  width: 890px;
+  margin: 0;
+  font-size: 146px;
+  font-weight: 500;
+  line-height: 0.8;
+}
+
+.cover-line {
+  position: absolute;
+  left: 80px;
+  top: 577px;
+  width: 870px;
+  height: 4px;
+  background: var(--white);
+}
+
+.cover-role {
+  position: absolute;
+  top: 653px;
+  font-size: 16px;
+  line-height: normal;
+  white-space: nowrap;
+}

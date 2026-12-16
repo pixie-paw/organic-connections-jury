@@ -1,0 +1,102 @@
+/* The look of the Figma file "Final jury": dark background, Bricolage Grotesque for titles
+   and tags, Inter for body text, blue tags. Every slide is 1920 × 1080 and laid out like its Figma frame. */
+
+:root {
+  --bg: #0e1111;
+  --white: #fff;
+  --blue: #0072b6;
+  --title-font: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', sans-serif;
+  --body-font: 'Inter Variable', Inter, sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+body {
+  background: #000;
+}
+
+/* ---------- Stage ---------- */
+
+.viewport {
+  position: fixed;
+  inset: 0;
+}
+
+.stage {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform-origin: center;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--white);
+  font-family: var(--title-font);
+  /* Bricolage changes its shape with the text size (optical size), like Figma does */
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+}
+
+.stage p {
+  margin: 0;
+}
+
+/* ---------- Parts every slide shares ---------- */
+
+.slide {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+/* Puts an element at the x and y of its Figma frame */
+.abs {
+  position: absolute;
+}
+
+.wordmark {
+  position: absolute;
+  left: 80px;
+  top: 60px;
+  width: 195px;
+  height: 55px;
+}
+
+.tag {
+  position: absolute;
+  display: flex;
+  background: var(--blue);
+  color: var(--white);
+  font-size: 30px;
+  line-height: normal;
+  white-space: nowrap;
+  padding: 4px 16px;
+}
+
+.tag.small {
+  padding: 2px 10px;
+}
+
+.footer-text {
+  position: absolute;
+  top: 1001px;
+  font-size: 20px;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+/* "Go to slide 12": shows while a number is being typed */
+.jump-hint {
+  position: absolute;
+  right: 40px;
+  top: 40px;
+  padding: 8px 16px;
+  background: var(--blue);
+  font-size: 24px;
+  z-index: 10;
+}
