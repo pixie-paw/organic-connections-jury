@@ -1,0 +1,67 @@
+.stones-compare {
+  position: absolute;
+  left: 80px;
+  top: 438px;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.stones-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.stones-tag {
+  position: static;
+  font-size: 20px;
+}
+
+.stones-img {
+  display: block;
+  height: 262px;
+  object-fit: cover;
+}
+
+.stones-arrow {
+  flex-shrink: 0;
+  width: 60px;
+  height: 28px;
+  overflow: visible;
+}
+
+.stones-caption {
+  font-size: 18px;
+  color: #b8bdbf;
+  white-space: nowrap;
+}
+
+.stones-reasons {
+  position: absolute;
+  left: 80px;
+  top: 804px;
+  width: 1760px;
+  display: flex;
+  gap: 40px;
+}
+
+.stones-reason {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stones-reason-title {
+  font-size: 26px;
+  font-weight: 500;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.stones-reason-text {
+  font-size: 20px;
+  line-height: 28px;
+}
