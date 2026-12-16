@@ -3,5 +3,6 @@ import type { Component } from 'solid-js';
 import S01Cover from './S01Cover';
 import S02Client from './S02Client';
 import S03Brief from './S03Brief';
+import S04Installation from './S04Installation';
 
-export const slides: Component[] = [S01Cover, S02Client, S03Brief];
+export const slides: Component[] = [S01Cover, S02Client, S03Brief, S04Installation];
