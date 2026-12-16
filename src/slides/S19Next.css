@@ -1,0 +1,74 @@
+.next p {
+  line-height: normal;
+}
+
+.next-testing {
+  position: absolute;
+  left: 80px;
+  top: 350px;
+  width: 980px;
+}
+
+.next-heading {
+  font-size: 34px;
+  font-weight: 500;
+}
+
+.next .next-list {
+  margin-top: 18px;
+  border-bottom: 1px solid #404245;
+}
+
+.next-row {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 16px 0;
+  border-top: 1px solid #404245;
+}
+
+.next-num {
+  width: 70px;
+  height: 48px;
+  flex-shrink: 0;
+  font-size: 40px;
+  font-weight: 500;
+  color: var(--pink);
+}
+
+.next-text {
+  font-size: 26px;
+}
+
+.next-sustain {
+  left: 1180px;
+  top: 350px;
+  width: 660px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.next-sub {
+  font-family: var(--body-font);
+  font-weight: 300;
+  font-size: 20px;
+  color: #b8bdbf;
+}
+
+.next-material {
+  font-family: var(--body-font);
+  font-size: 24px;
+}
+
+.next .next-explore {
+  margin-top: 28px;
+  font-size: 26px;
+  font-weight: 500;
+  color: var(--pink);
+}
+
+.next-question {
+  font-size: 26px;
+}
