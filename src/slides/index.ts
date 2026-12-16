@@ -7,5 +7,6 @@ import S04Installation from './S04Installation';
 import S05IdeaOrigin from './S05IdeaOrigin';
 import S06Framework from './S06Framework';
 import S07Hall4Plan from './S07Hall4Plan';
+import S08Accessible from './S08Accessible';
 
-export const slides: Component[] = [S01Cover, S02Client, S03Brief, S04Installation, S05IdeaOrigin, S06Framework, S07Hall4Plan];
+export const slides: Component[] = [S01Cover, S02Client, S03Brief, S04Installation, S05IdeaOrigin, S06Framework, S07Hall4Plan, S08Accessible];
