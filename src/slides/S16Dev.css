@@ -1,0 +1,37 @@
+.dev-list {
+  position: absolute;
+  left: 80px;
+  top: 350px;
+  width: 1760px;
+  display: flex;
+  flex-direction: column;
+}
+
+.dev-row {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 16px 0;
+  border-top: 1px solid #404245;
+  line-height: normal;
+}
+
+.dev-num {
+  width: 70px;
+  flex-shrink: 0;
+  font-size: 34px;
+  font-weight: 500;
+  color: var(--pink);
+}
+
+.dev-tool {
+  width: 560px;
+  flex-shrink: 0;
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.dev-why {
+  flex: 1;
+  font-size: 22px;
+}
