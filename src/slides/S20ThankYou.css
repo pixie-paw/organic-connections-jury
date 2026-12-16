@@ -1,0 +1,93 @@
+.thanks p,
+.thanks a {
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.card.thanks-card {
+  top: 400px;
+  flex-direction: row;
+  width: 840px;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.thanks-info {
+  width: 508px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.thanks .thanks-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.thanks-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: #333638;
+}
+
+.thanks-who {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.thanks-name {
+  font-size: 40px;
+  font-weight: 500;
+}
+
+.thanks-role {
+  font-family: var(--body-font);
+  font-weight: 300;
+  font-size: 22px;
+  color: #b8bdbf;
+}
+
+.thanks-field {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.thanks-label {
+  font-size: 14px;
+  color: #b8bdbf;
+}
+
+.thanks-field a {
+  font-family: var(--body-font);
+  font-size: 20px;
+  color: #4d9ee5;
+  text-decoration: none;
+}
+
+.thanks-qr {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.thanks-qr img {
+  display: block;
+  width: 220px;
+  height: 220px;
+}
+
+.thanks-qr p {
+  font-family: var(--body-font);
+  font-weight: 300;
+  font-size: 16px;
+  color: #b8bdbf;
+}
