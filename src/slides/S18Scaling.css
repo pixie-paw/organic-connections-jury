@@ -1,0 +1,105 @@
+.scaling p,
+.scaling span {
+  line-height: normal;
+}
+
+.grow-num {
+  position: absolute;
+  font-size: 34px;
+  font-weight: 500;
+  color: var(--pink);
+  white-space: nowrap;
+}
+
+.grow-title {
+  position: absolute;
+  font-size: 30px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.grow-text {
+  position: absolute;
+  width: 560px;
+  font-size: 22px;
+}
+
+.grow-area,
+.grow-zone {
+  position: absolute;
+  box-sizing: border-box;
+  width: 188px;
+  height: 118px;
+  border: 1px solid #404245;
+}
+
+.grow-area {
+  background: #212324;
+}
+
+.grow-zone {
+  background: #333638;
+  font-family: var(--body-font);
+  font-weight: 300;
+  font-size: 14px;
+  color: #b8bdbf;
+  text-align: center;
+  line-height: 116px;
+}
+
+/* positions inside the area are measured from its outer edge, like in Figma */
+.grow-stone {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  margin: -1px 0 0 -1px;
+  border-radius: 50%;
+  background: var(--pink);
+}
+
+.grow-projector {
+  position: absolute;
+  left: 87px;
+  top: 5px;
+}
+
+.grow-projector-label {
+  position: absolute;
+  left: 130px;
+  top: 3px;
+  font-family: var(--body-font);
+  font-weight: 300;
+  font-size: 12px;
+  color: #b8bdbf;
+}
+
+.grow-flow {
+  position: absolute;
+  width: 12px;
+}
+
+.grow-flow svg {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.grow-flow-line {
+  position: absolute;
+  left: 5px;
+  top: 8px;
+  width: 2px;
+  height: 26px;
+  background: #4d9ee5;
+}
+
+.grow-flow-label {
+  position: absolute;
+  left: 16px;
+  top: 14px;
+  font-family: var(--body-font);
+  font-weight: 300;
+  font-size: 14px;
+  color: #4d9ee5;
+  white-space: nowrap;
+}
