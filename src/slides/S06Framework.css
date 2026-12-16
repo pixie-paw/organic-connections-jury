@@ -1,0 +1,267 @@
+.paper {
+  position: absolute;
+  top: 330px;
+  width: 560px;
+  height: 590px;
+  box-sizing: border-box;
+  padding: 28px 32px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  overflow: hidden;
+  background: #212324;
+}
+
+.paper-head {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.paper-title {
+  font-size: 32px;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.paper-source {
+  font-size: 18px;
+  color: #b8bdbf;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.paper-finding {
+  font-family: var(--body-font);
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 25px;
+}
+
+.paper-took {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.paper-took-label {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.9px;
+  color: #4d9ee5;
+  line-height: normal;
+}
+
+.paper-took-text {
+  font-size: 19px;
+  line-height: 27px;
+}
+
+/* Audience Funnel */
+.funnel {
+  width: 496px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.funnel-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.funnel-text {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  height: 20px;
+}
+
+.funnel-label {
+  font-family: var(--body-font);
+  font-size: 17px;
+}
+
+.funnel-value {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.funnel-track {
+  height: 12px;
+  border-radius: 2px;
+  background: #303336;
+}
+
+.funnel-bar {
+  height: 12px;
+  border-radius: 2px;
+}
+
+/* Honeypot Model */
+.honeypot {
+  position: relative;
+  width: 496px;
+  height: 190px;
+  flex-shrink: 0;
+}
+
+.honeypot-line {
+  position: absolute;
+  left: 49.6px;
+  top: 17px;
+  width: 396.8px;
+  height: 2px;
+  background: #525759;
+}
+
+.honeypot-step {
+  position: absolute;
+  top: 0;
+  width: 93.2px;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.honeypot-dot {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.honeypot-name {
+  margin-top: 12px;
+  font-family: var(--body-font);
+  font-size: 15px;
+  line-height: 19px;
+  text-align: center;
+}
+
+.honeypot-box {
+  position: absolute;
+  top: 120px;
+  width: 228px;
+  height: 70px;
+  box-sizing: border-box;
+  padding: 10px 16px;
+  background: #303336;
+}
+
+.honeypot-box-label {
+  font-family: var(--body-font);
+  font-size: 15px;
+  color: #b8bdbf;
+}
+
+.honeypot-box-word {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.honeypot-plus {
+  position: absolute;
+  left: 241px;
+  top: 140px;
+  font-size: 26px;
+  font-weight: 500;
+  line-height: normal;
+}
+
+/* Designing the Spectator Experience */
+.spectator {
+  position: relative;
+  width: 496px;
+  height: 236px;
+  flex-shrink: 0;
+}
+
+.spectator-axis {
+  position: absolute;
+  font-family: var(--body-font);
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 19px;
+  color: #b8bdbf;
+  white-space: nowrap;
+}
+
+.spectator-cell {
+  position: absolute;
+  width: 201px;
+  height: 96px;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  background: #303336;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.spectator-ours {
+  position: absolute;
+  left: 309px;
+  top: 192px;
+  padding: 4px 10px;
+  background: var(--blue);
+  font-family: var(--body-font);
+  font-weight: 500;
+  font-size: 13px;
+  line-height: normal;
+}
+
+/* Our tests confirmed it */
+.tests {
+  position: absolute;
+  left: 80px;
+  top: 946px;
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.tests .tag {
+  position: static;
+}
+
+.tests-round {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tests-round-name {
+  font-family: var(--body-font);
+  font-size: 20px;
+  color: #b8bdbf;
+}
+
+.tests-gap {
+  width: 4px;
+}
+
+.tests-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #f07a7a;
+}
+
+.tests-dot.no {
+  box-sizing: border-box;
+  background: none;
+  border: 2px solid #525759;
+}
+
+.tests-text {
+  font-size: 22px;
+  white-space: nowrap;
+}
