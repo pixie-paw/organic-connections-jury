@@ -1,0 +1,85 @@
+.shapes-row {
+  position: absolute;
+  left: 80px;
+  top: 420px;
+  display: flex;
+  gap: 40px;
+}
+
+.shapes-card {
+  width: 530px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.shapes-photo {
+  display: block;
+  width: 530px;
+  height: 250px;
+  object-fit: cover;
+  background: #212324;
+}
+
+.shapes-name {
+  font-size: 26px;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.shapes-text {
+  font-size: 20px;
+  line-height: normal;
+}
+
+.shapes-keystone {
+  position: absolute;
+  left: 1220px;
+  top: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.shapes-keystone img {
+  display: block;
+  width: 550px;
+  height: 355.649px;
+  object-fit: cover;
+}
+
+.shapes-caption {
+  font-size: 18px;
+  color: #b8bdbf;
+}
+
+.shapes-did {
+  position: absolute;
+  left: 80px;
+  top: 850px;
+  width: 1640px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.shapes-did-title {
+  font-size: 26px;
+  font-weight: 500;
+  color: #f07a7a;
+  line-height: normal;
+}
+
+.shapes-did-text {
+  font-size: 22px;
+  line-height: normal;
+}
+
+.shapes-sources {
+  left: 80px;
+  top: 967px;
+  width: 1560px;
+  font-size: 14px;
+  color: #b8bdbf;
+  white-space: normal;
+}
