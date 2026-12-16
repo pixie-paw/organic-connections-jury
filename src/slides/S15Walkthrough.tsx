@@ -34,7 +34,6 @@ export default function S15Walkthrough() {
           src={VIEWER}
           title="3D walkthrough of the installation at Kortrijk Xpo"
           allow="fullscreen; autoplay"
-          allowfullscreen
         />
       </div>
 
