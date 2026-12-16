@@ -80,7 +80,7 @@ export default function S18Scaling() {
         How the installation can grow
       </h2>
       <div class="rule" style={{ left: '80px', top: '290px', width: '520px' }} />
-      <p class="slide-intro" style={{ top: '314px', width: '1700px', 'line-height': '40px' }}>
+      <p class="slide-intro" style={{ top: '314px', width: '1700px' }}>
         A@W runs in more than 30 countries, each with a different hall and budget. So, we designed the smallest area
         that can work, and this budget plan shows how it can grow by a few rules.
       </p>

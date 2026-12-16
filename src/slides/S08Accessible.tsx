@@ -27,7 +27,7 @@ export default function S08Accessible() {
         Accessible for everyone
       </h2>
       <div class="rule" style={{ left: '80px', top: '290px', width: '520px' }} />
-      <p class="slide-intro" style={{ top: '314px', width: '1500px', 'line-height': '40px' }}>
+      <p class="slide-intro" style={{ top: '314px', width: '1500px' }}>
         There’s no law for a temporary installation like ours, so we follow existing building and exhibition guidelines.
       </p>
 

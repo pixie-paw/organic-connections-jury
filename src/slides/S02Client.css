@@ -3,8 +3,8 @@
   left: 80px;
   top: 260px;
   width: 560px;
-  margin: 0;
-  font-size: 80px;
+  margin: 24px 0 0; /* two lines, 12px each, see .slide-title */
+  font-size: 68px;
   font-weight: 500;
   line-height: 1;
 }
@@ -14,8 +14,9 @@
   left: 80px;
   top: 464px;
   width: 560px;
-  font-size: 30px;
-  line-height: 1.1;
+  font-size: 26px;
+  line-height: 1.3;
+  color: var(--intro);
 }
 
 .client-fact {

@@ -25,7 +25,7 @@ export default function S05IdeaOrigin() {
       <Wordmark />
       <SectionTag name="UX" />
 
-      <h2 class="slide-title" style={{ top: '190px', width: '640px' }}>
+      <h2 class="slide-title" style={{ top: '190px', width: '560px', '--title-lines': 2 }}>
         Where the idea came from
       </h2>
       <div class="rule" style={{ left: '80px', top: '370px', width: '520px' }} />

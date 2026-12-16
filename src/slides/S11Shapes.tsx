@@ -14,7 +14,7 @@ export default function S11Shapes() {
         The psychology of shapes
       </h2>
       <div class="rule" style={{ left: '80px', top: '290px', width: '520px' }} />
-      <p class="slide-intro" style={{ top: '314px', width: '1700px', 'line-height': '40px' }}>
+      <p class="slide-intro" style={{ top: '314px', width: '1700px' }}>
         As we learned in Experience Design, shapes influence how people feel in a space.
       </p>
 

@@ -22,7 +22,7 @@
 }
 
 .shapes-name {
-  font-size: 26px;
+  font-size: 22px;
   font-weight: 500;
   line-height: normal;
 }
@@ -64,9 +64,9 @@
 }
 
 .shapes-did-title {
-  font-size: 26px;
+  font-size: 22px;
   font-weight: 500;
-  color: #f07a7a;
+  color: var(--pink);
   line-height: normal;
 }
 

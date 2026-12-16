@@ -27,7 +27,7 @@ export default function S07Hall4Plan() {
         Hall 4 from above
       </h2>
       <div class="rule" style={{ left: '80px', top: '290px', width: '520px' }} />
-      <p class="slide-intro" style={{ top: '314px', width: '1500px', 'line-height': '40px' }}>
+      <p class="slide-intro" style={{ top: '314px', width: '1500px' }}>
         Visitors walk in from the corridor and pass three zones.
       </p>
 

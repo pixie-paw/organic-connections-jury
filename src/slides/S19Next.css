@@ -29,15 +29,14 @@
 
 .next-num {
   width: 70px;
-  height: 48px;
   flex-shrink: 0;
-  font-size: 40px;
+  font-size: 34px;
   font-weight: 500;
   color: var(--pink);
 }
 
 .next-text {
-  font-size: 26px;
+  font-size: 22px;
 }
 
 .next-sustain {

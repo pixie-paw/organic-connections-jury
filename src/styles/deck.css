@@ -181,8 +181,10 @@ body {
 /* ---------- Pink cards and number squares ---------- */
 
 :root {
-  --pink: #ef7978;
-  --pink-half: #ef797880;
+  --pink: #f07a7a;
+  --pink-half: #f07a7a80;
+  /* light grey of the intro text in Figma */
+  --intro: #dedede;
 }
 
 /* A square pink number, like the 1 to 4 on the brief */
@@ -205,8 +207,10 @@ body {
   position: absolute;
   left: 80px;
   width: 560px;
-  margin: 0;
-  font-size: 80px;
+  /* 68px instead of Figma's 80px for more breathing room. The margin pushes it down by the
+     12px per line it lost, so the gap to the white line under it stays the same. */
+  margin: calc(var(--title-lines, 1) * 12px) 0 0;
+  font-size: 68px;
   font-weight: 500;
   line-height: 1;
 }
@@ -217,6 +221,7 @@ body {
   width: 560px;
   font-family: var(--body-font);
   font-weight: 300;
-  font-size: 30px;
-  line-height: 1.1;
+  font-size: 26px;
+  line-height: 1.3;
+  color: var(--intro);
 }

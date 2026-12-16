@@ -50,5 +50,6 @@
 
 .plan-legend-desc {
   font-size: 20px;
+  color: var(--intro);
   line-height: 28px;
 }
