@@ -1,0 +1,48 @@
+.idea-flow {
+  position: absolute;
+  left: 80px;
+  top: 508px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.idea-step {
+  box-sizing: border-box;
+  width: 620px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #212324;
+}
+
+.idea-step-title {
+  font-size: 28px;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.idea-step-text {
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+.idea-brainstorm {
+  left: 720px;
+  top: 150px;
+  width: 600px;
+  height: 448px;
+  box-sizing: border-box;
+  border: 2.861px solid var(--white);
+  border-radius: 1.431px;
+  object-position: bottom;
+}
+
+.idea-credits {
+  left: 720px;
+  top: 930px;
+  width: 1130px;
+  font-size: 14px;
+  white-space: normal;
+}

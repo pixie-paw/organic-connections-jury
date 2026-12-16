@@ -4,5 +4,6 @@ import S01Cover from './S01Cover';
 import S02Client from './S02Client';
 import S03Brief from './S03Brief';
 import S04Installation from './S04Installation';
+import S05IdeaOrigin from './S05IdeaOrigin';
 
-export const slides: Component[] = [S01Cover, S02Client, S03Brief, S04Installation];
+export const slides: Component[] = [S01Cover, S02Client, S03Brief, S04Installation, S05IdeaOrigin];
