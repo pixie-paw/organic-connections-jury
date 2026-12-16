@@ -31,7 +31,7 @@ export default function S10Stones() {
         Why we chose stones instead of walls
       </h2>
       <div class="rule" style={{ left: '80px', top: '290px', width: '520px' }} />
-      <p class="slide-intro" style={{ top: '314px', width: '1700px', 'line-height': '40px' }}>
+      <p class="slide-intro" style={{ top: '314px', width: '1700px' }}>
         The brief asked for two 7 × 3 m walls. We learned that the walls were actually optional, and that something that
         doesn’t block the way would be much better.
       </p>

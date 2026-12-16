@@ -22,7 +22,7 @@ export default function S12Growth() {
         Simulating how mycelium grows
       </h2>
       <div class="rule" style={{ left: '80px', top: '290px', width: '520px' }} />
-      <p class="slide-intro" style={{ top: '314px', width: '1700px', 'line-height': '40px' }}>
+      <p class="slide-intro" style={{ top: '314px', width: '1700px' }}>
         Real mycelium grows from its tips and branches out to look for food. We built a tool in the browser to simulate
         that, so our visuals grow the way mycelium does in nature.
       </p>

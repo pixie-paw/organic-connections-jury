@@ -24,7 +24,7 @@ export default function S09Testing() {
         Insights from testing
       </h2>
       <div class="rule" style={{ left: '80px', top: '290px', width: '520px' }} />
-      <p class="slide-intro" style={{ top: '314px', width: '1500px', 'line-height': '40px' }}>
+      <p class="slide-intro" style={{ top: '314px', width: '1500px' }}>
         To test our visual style, A@W shared our online survey with their network. 22 people watched a 20-second video
         and answered how much, in their view, our installation was clear enough, and fitting for the trade fair.
       </p>

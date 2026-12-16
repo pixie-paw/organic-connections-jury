@@ -22,7 +22,7 @@ export default function S13Patterns() {
         Trying out different patterns
       </h2>
       <div class="rule" style={{ left: '80px', top: '290px', width: '520px' }} />
-      <p class="slide-intro" style={{ top: '314px', width: '1700px', 'line-height': '40px' }}>
+      <p class="slide-intro" style={{ top: '314px', width: '1700px' }}>
         People who grow mycelium usually grow it in round dishes. We used that idea to try out different growth
         patterns around each keystone, to find a prettier mycelium pattern for our installation.
       </p>
