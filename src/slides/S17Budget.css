@@ -1,0 +1,125 @@
+.budget-total {
+  position: absolute;
+  left: 80px;
+  top: 330px;
+  font-size: 72px;
+  font-weight: 500;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.budget-of {
+  position: absolute;
+  left: 80px;
+  top: 420px;
+  font-family: var(--body-font);
+  font-weight: 300;
+  font-size: 28px;
+  color: #b8bdbf;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.budget-bars {
+  position: absolute;
+  left: 80px;
+  top: 498px;
+  width: 1040px;
+  border-bottom: 1px solid #404245;
+}
+
+.budget-row {
+  position: relative;
+  height: 74px;
+  border-top: 1px solid #404245;
+  line-height: normal;
+}
+
+.budget-name {
+  position: absolute;
+  left: 0;
+  top: 11px;
+  font-size: 24px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.budget-what {
+  position: absolute;
+  left: 0;
+  top: 42px;
+  font-family: var(--body-font);
+  font-weight: 300;
+  font-size: 17px;
+  color: #b8bdbf;
+  white-space: nowrap;
+}
+
+.budget-bar {
+  position: absolute;
+  left: 420px;
+  top: 27px;
+  height: 18px;
+  display: flex;
+}
+
+.budget-low {
+  height: 100%;
+  background: var(--pink);
+}
+
+.budget-range {
+  height: 100%;
+  background: #f07a7a59;
+}
+
+.budget-amount {
+  position: absolute;
+  right: 0;
+  top: 22.5px;
+  font-family: var(--body-font);
+  font-size: 22px;
+  white-space: nowrap;
+}
+
+.budget-discuss {
+  position: absolute;
+  left: 1200px;
+  top: 499px;
+  width: 640px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  line-height: normal;
+}
+
+.budget-discuss-title {
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.budget-discuss-sub {
+  font-family: var(--body-font);
+  font-weight: 300;
+  font-size: 20px;
+  color: #b8bdbf;
+}
+
+.budget-item {
+  display: flex;
+  gap: 18px;
+  padding-top: 10px;
+}
+
+.budget-item-num {
+  width: 44px;
+  flex-shrink: 0;
+  font-size: 26px;
+  font-weight: 500;
+  color: var(--pink);
+}
+
+.budget-item-text {
+  font-size: 22px;
+}
