@@ -1,0 +1,50 @@
+.accessible-sketch {
+  position: absolute;
+  left: 40px;
+  top: 400px;
+  width: 1040px;
+  height: 520px;
+}
+
+.accessible-stats {
+  position: absolute;
+  left: 1120px;
+  top: 400px;
+  width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.accessible-stat {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.accessible-big {
+  flex-shrink: 0;
+  width: 280px;
+  font-size: 40px;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.accessible-text {
+  flex: 1;
+  font-size: 22px;
+  line-height: 30px;
+}
+
+.accessible-divider {
+  height: 1px;
+  background: rgb(255 255 255 / 0.15);
+}
+
+.accessible-sources {
+  left: 80px;
+  top: 950px;
+  font-weight: 400;
+  font-size: 14px;
+  color: #b8bdbf;
+}
