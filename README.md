@@ -19,7 +19,7 @@ The slides were designed in Figma first (page "Final jury"), then rebuilt here i
 
 - Built with [Solid](https://www.solidjs.com/) 1.9.17 and [Vite](https://vite.dev/) 7.
 - Fonts: Bricolage Grotesque and Inter, through Fontsource (SIL Open Font Licence).
-- The 3D walkthrough on slide 15 is Halim's site, shown in a frame: https://abhyka.github.io/architects-work/
+- The 3D walkthrough on slide 5 is Halim's site, shown in a frame: https://abhyka.github.io/architects-work/
 
 ## What's in the repository
 

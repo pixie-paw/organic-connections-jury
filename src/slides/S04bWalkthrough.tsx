@@ -1,9 +1,10 @@
-// Slide 15: walk through the installation (Figma frame "Jury 15 · Design · Walk through the installation")
+// Slide 5: walk through the installation (Figma frame "Jury 15 · Design · Walk through the installation").
+// Named S04b so it sorts right after slide 4 and before the UX part, without renumbering every slide after it.
 // The box holds Halim's live 3D viewer of the venue. Clicking in it gives the keys to the viewer
 // (W A S D, arrows, 1 to 4 for the keystones). Moving the mouse out of the box gives them back to the slides.
 import SectionTag from '../components/SectionTag';
 import Wordmark from '../components/Wordmark';
-import './S15Walkthrough.css';
+import './S04bWalkthrough.css';
 
 const VIEWER = 'https://abhyka.github.io/architects-work/';
 
